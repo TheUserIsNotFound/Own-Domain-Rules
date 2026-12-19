@@ -204,8 +204,8 @@
 ||checkip.com^
 ||checkip.de^
 ||checkip.dev^
+||ipip.net^
 ||test-ipv6.in^
-||test-ipv6.jp^
 ||checkip.gr^
 ||checkip.hk^
 ||checkip.in^
@@ -273,9 +273,9 @@
 ||dnsleak.com^
 ||dnsleak.dev^
 ||dnsleak.net^
+||test-ipv6.jp^
 ||test-ipv6.cz^
 ||test-ipv6.nl^
-||test-ipv6.run^
 ||dnsleaktest.com^
 ||dnsleaktest.org^
 ||echoip.de^
@@ -323,7 +323,7 @@
 ||fullip.info^
 ||geodatatool.com^
 ||geoip.cc^
-||test-ipv6.com^
+||test-ipv6.run^
 ||geoip.com^
 ||geoip.hu^
 ||geoip.online^
@@ -376,7 +376,7 @@
 ||getmyip.se^
 ||getmyip.sh^
 ||getmyip.uk^
-||test-ipv6.se^
+||test-ipv6.com^
 ||getmyipaddress.io^
 ||getmyipaddress.org^
 ||grabify.link^
@@ -516,8 +516,8 @@
 ||ip.app^
 ||ip.cc^
 ||ip.ci^
+||test-ipv6.se^
 ||test-ipv6.cl^
-||ip6.ro^
 ||ip.fm^
 ||ip.gs^
 ||ip.guide^
@@ -526,7 +526,7 @@
 ||ip.info^
 ||ip.me^
 ||ip.net^
-||testipv6.be^
+||ip6.ro^
 ||ip.network^
 ||ip.pn^
 ||ip.sb^
@@ -614,7 +614,7 @@
 ||ipaddress.ai^
 ||ipaddress.be^
 ||ipaddress.ca^
-||testipv6.ca^
+||testipv6.be^
 ||ipaddress.com^
 ||ipaddress.dev^
 ||ipaddress.es^
@@ -635,7 +635,7 @@
 ||ipaddress.to^
 ||ipaddress.uk^
 ||ipaddress.you^
-||testipv6.de^
+||testipv6.ca^
 ||ipaddressdetails.com^
 ||ipaddresslocation.net^
 ||ipaddresslocation.org^
@@ -676,7 +676,7 @@
 ||ipchaxun.org^
 ||ipcheck.be^
 ||ipcheck.cc^
-||testipv6.net^
+||testipv6.de^
 ||ipcheck.dev^
 ||ipcheck.fyi^
 ||ipcheck.gr^
@@ -854,7 +854,7 @@
 ||iplocate.net^
 ||iplocate.org^
 ||iplocate.ru^
-||sixte.st^
+||testipv6.net^
 ||iplocation.com^
 ||iplocation.info^
 ||iplocation.io^
@@ -921,12 +921,12 @@
 ||ipqs.xyz^
 ||ipqualityscore.com^
 ||ipquery.io^
-||ipv6ready.me^
+||sixte.st^
 ||ipregistry.co^
 ||iprisk.ai^
 ||iprisk.top^
 ||iproyal.com^
-||ipv6.uz^
+||ipv6ready.me^
 ||ipscan.me^
 ||ipscan.tr^
 ||ipscaner.com^
@@ -1009,7 +1009,7 @@
 ||l2.io^
 ||leakcentral.xyz^
 ||localizaip.com^
-||test-ipv6.hu^
+||ipv6.uz^
 ||location-with-ip.com^
 ||lookip.io^
 ||lookip.net^
@@ -1026,7 +1026,7 @@
 ||meip.eu^
 ||meipaddress.com^
 ||meu-ip.pt^
-||ipip.net^
+||test-ipv6.hu^
 ||meuip.app^
 ||meuip.co^
 ||meuip.com^
@@ -1614,7 +1614,7 @@
 ||meuip.com.br^
 ||ip.pe.kr^
 ||ip.skk.moe^
-||test-ipv6.arauc.br^
+||address.co.il^
 ||ip.tyk.nu^
 ||meuenderecoip.com.br^
 ||whatismyip.com.tw^
@@ -1633,7 +1633,6 @@
 ||checkip.com.vn^
 ||checkip.com.br^
 ||bgp.he.net^
-||address.co.il^
 ||test-ipv6.cgates.lt^
 ||test-ipv6.roedu.net^
 ||test-ipv6.fratec.net^
@@ -1648,10 +1647,11 @@
 ||test-ipv6.coloradointerlink.net^
 ||test-ipv6.triplebit.us^
 ||test.version6.ru^
-||ip.api.skk.moe^
+||test-ipv6.arauc.br^
 ||test-ipv6.ams.vr.org^
 ||test-ipv6.cs.umd.edu^
 ||test-ipv6.csclub.uwaterloo.ca^
+||ip.api.skk.moe^
 ||chaip.me^
 ||check-host.cn^
 ||cip.cc^
@@ -1695,5 +1695,5 @@
 ||todetect.cn^
 ||whatip.cn^
 ||whatismyip.com.cn^
-||myip.la^
 ||testipv6.cn^
+||myip.la^
